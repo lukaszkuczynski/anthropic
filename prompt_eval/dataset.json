@@ -1,14 +1,17 @@
 [
   {
-    "task": "Create a JSON configuration object for an AWS Lambda function that processes S3 events, with memory set to 512MB, timeout of 60 seconds, and environment variables for a DynamoDB table name",
-    "format": "json"
+    "task": "Parse an AWS S3 bucket name from a full S3 URI (e.g., 's3://my-bucket-name/path/to/object') and extract only the bucket name",
+    "format": "regex",
+    "solution_criteria": "The regex should correctly match and capture bucket names from S3 URIs, handling various valid S3 bucket naming conventions (lowercase letters, numbers, hyphens), and return only the bucket name without the protocol or path"
   },
   {
-    "task": "Write a Python function that takes an AWS S3 object key and returns the bucket name and file extension",
-    "format": "python"
+    "task": "Create a JSON configuration object for an AWS Lambda function that includes function name, runtime (Python 3.11), timeout (30 seconds), memory size (256 MB), and environment variables for database connection",
+    "format": "json",
+    "solution_criteria": "The JSON object should follow AWS Lambda configuration structure, contain all specified fields with correct data types, and be valid JSON that could be used as input for AWS Lambda API calls"
   },
   {
-    "task": "Create a regex pattern that validates AWS IAM role ARNs in the format: arn:aws:iam::123456789012:role/RoleName",
-    "format": "regex"
+    "task": "Write a Python function that validates an AWS IAM role ARN format and returns True if valid, False otherwise. The ARN should follow the pattern: arn:aws:iam::account-id:role/role-name",
+    "format": "python",
+    "solution_criteria": "The function should accept a string input, validate the ARN structure matches AWS IAM role format requirements, handle edge cases like missing components, and return a boolean value"
   }
 ]
