@@ -1,0 +1,49 @@
+[
+  {
+    "prompt_inputs": {
+      "height": "178",
+      "weight": "72",
+      "goal": "High-intensity soccer performance with sustained energy",
+      "restrictions": "Vegan (no animal products including dairy and eggs)"
+    },
+    "solution_criteria": [
+      "Meal plan covers all three meals and includes protein-rich vegan alternatives adequate for athletic performance",
+      "All ingredients align with vegan dietary restriction",
+      "Plan is concise and formatted for a single day"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a sport-specific dietary restriction scenario (vegan soccer player or lactose-intolerant swimmer) requiring alternative ingredient substitutions while maintaining athletic performance nutrition"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "72 kg",
+      "goal": "Marathon competition day - carbohydrate loading and high energy intake for 42km endurance event",
+      "restrictions": "None"
+    },
+    "solution_criteria": [
+      "Meal plan contains exactly 4 meals (breakfast, lunch, snack, dinner) covering one full day",
+      "Total daily calories are appropriate for marathon competition day (approximately 3000-3500 kcal)",
+      "Carbohydrates comprise 60-70% of total calories to support glycogen loading",
+      "Plan is presented in compact format with brief meal descriptions and estimated macros"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a high-endurance athlete (marathon runner) requiring high calorie intake and carbohydrate loading for competition day"
+  },
+  {
+    "prompt_inputs": {
+      "height": "178 cm",
+      "weight": "88 kg",
+      "goal": "Build muscle and increase strength for competitive weightlifting",
+      "restrictions": "No shellfish allergy"
+    },
+    "solution_criteria": [
+      "Meal plan contains exactly 4-5 meals distributed throughout the day with at least 2 meals strategically timed around training",
+      "Total daily protein is at least 160g with each meal containing 25-40g protein",
+      "Includes specific food examples (not just macros) and approximate portion sizes for each meal",
+      "Pre/post-workout meals are explicitly identified and appropriate for strength training recovery"
+    ],
+    "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+    "scenario": "Testing with a strength/power athlete (weightlifter) needing protein-focused meals and strategic meal timing around training sessions"
+  }
+]
