@@ -1,0 +1,296 @@
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Prompt Evaluation Report</title>
+        <style>
+            body {
+                font-family: Arial, sans-serif;
+                line-height: 1.6;
+                margin: 0;
+                padding: 20px;
+                color: #333;
+            }
+            .header {
+                background-color: #f0f0f0;
+                padding: 20px;
+                border-radius: 5px;
+                margin-bottom: 20px;
+            }
+            .summary-stats {
+                display: flex;
+                justify-content: space-between;
+                flex-wrap: wrap;
+                gap: 10px;
+            }
+            .stat-box {
+                background-color: #fff;
+                border-radius: 5px;
+                padding: 15px;
+                box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+                flex-basis: 30%;
+                min-width: 200px;
+            }
+            .stat-value {
+                font-size: 24px;
+                font-weight: bold;
+                margin-top: 5px;
+            }
+            table {
+                width: 100%;
+                border-collapse: collapse;
+                margin-top: 20px;
+            }
+            th {
+                background-color: #4a4a4a;
+                color: white;
+                text-align: left;
+                padding: 12px;
+            }
+            td {
+                padding: 10px;
+                border-bottom: 1px solid #ddd;
+                vertical-align: top;
+            }
+            tr:nth-child(even) {
+                background-color: #f9f9f9;
+            }
+            .output-cell {
+                white-space: pre-wrap;
+            }
+            .score {
+                font-weight: bold;
+                padding: 5px 10px;
+                border-radius: 3px;
+                display: inline-block;
+            }
+            .score-high {
+                background-color: #c8e6c9;
+                color: #2e7d32;
+            }
+            .score-medium {
+                background-color: #fff9c4;
+                color: #f57f17;
+            }
+            .score-low {
+                background-color: #ffcdd2;
+                color: #c62828;
+            }
+            .output {
+                overflow: auto;
+                white-space: pre-wrap;
+            }
+
+            .output pre {
+                background-color: #f5f5f5;
+                border: 1px solid #ddd;
+                border-radius: 4px;
+                padding: 10px;
+                margin: 0;
+                font-family: 'Consolas', 'Monaco', 'Courier New', monospace;
+                font-size: 14px;
+                line-height: 1.4;
+                color: #333;
+                box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+                overflow-x: auto;
+                white-space: pre-wrap; 
+                word-wrap: break-word; 
+            }
+
+            td {
+                width: 20%;
+            }
+            .score-col {
+                width: 80px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Prompt Evaluation Report</h1>
+            <div class="summary-stats">
+                <div class="stat-box">
+                    <div>Total Test Cases</div>
+                    <div class="stat-value">3</div>
+                </div>
+                <div class="stat-box">
+                    <div>Average Score</div>
+                    <div class="stat-value">3.0 / 10</div>
+                </div>
+                <div class="stat-box">
+                    <div>Pass Rate (≥7)</div>
+                    <div class="stat-value">0.0%</div>
+                </div>
+            </div>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Scenario</th>
+                    <th>Prompt Inputs</th>
+                    <th>Solution Criteria</th>
+                    <th>Output</th>
+                    <th>Score</th>
+                    <th>Reasoning</th>
+                </tr>
+            </thead>
+            <tbody>
+    
+            <tr>
+                <td>Testing with a sport-specific dietary restriction scenario (vegan soccer player or lactose-intolerant swimmer) requiring alternative ingredient substitutions while maintaining athletic performance nutrition</td>
+                <td class="prompt-inputs"><strong>height:</strong> 178<br><strong>weight:</strong> 72<br><strong>goal:</strong> High-intensity soccer performance with sustained energy<br><strong>restrictions:</strong> Vegan (no animal products including dairy and eggs)</td>
+                <td class="criteria">• Meal plan covers all three meals and includes protein-rich vegan alternatives adequate for athletic performance<br>• All ingredients align with vegan dietary restriction<br>• Plan is concise and formatted for a single day</td>
+                <td class="output"><pre># Vegan Nutrition Plan for Soccer Performance
+
+## Daily Calorie Target
+**~2,800-3,200 calories** (adjust based on training intensity)
+
+## Macronutrient Breakdown
+
+| Macro | Target | Key Foods |
+|-------|--------|-----------|
+| **Protein** | 110-130g (1.5-1.8g/kg) | Legumes, tofu, tempeh, seitan, nuts, seeds, plant-based protein powder |
+| **Carbs** | 420-480g (5.8-6.7g/kg) | Oats, rice, quinoa, pasta, potatoes, fruits, whole grains |
+| **Fat** | 70-85g | Avocado, nuts, seeds, olive oil, coconut oil |
+
+## Sample Daily Eating Schedule
+
+**Breakfast:** Oatmeal with banana, berries, almond butter, chia seeds
+
+**Mid-morning snack:** Hummus with vegetables + crackers
+
+**Lunch:** Lentil-based curry with brown rice and roasted vegetables
+
+**Pre-training snack:** Banana with peanut butter (1-2 hours before)
+
+**Dinner:** Tofu stir-fry with quinoa, broccoli, sesame oil
+
+**Post-training:** Plant-based protein shake with fruit and oat milk
+
+## Critical Tips
+- **Timing**: Carbs + protein within 30-60 min post-match/training
+- **Hydration**: 3-4L water daily + electrolytes on game days
+- **Variety**: Rotate protein sources to ensure complete amino acid profiles
+- **B12 supplement**: Essential for vegans
+
+Would you like specific meal prep ideas or nutrient timing for match days?</pre></td>
+                <td class="score-col"><span class="score score-low">4</span></td>
+                <td class="reasoning">The solution meets two of three mandatory requirements but critically fails on the third. It includes daily calories and macronutrient breakdown (mandatory requirements 1 and 2), and covers all three meals with vegan protein alternatives (secondary criterion). However, the mandatory requirement for 'meals with portions and timing' is not fully satisfied - portions are entirely missing, and timing is only partially specified. The plan is conceptually sound and concise, but lacks the specificity needed for practical implementation as a complete daily meal plan.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with a strength/power athlete (weightlifter) needing protein-focused meals and strategic meal timing around training sessions</td>
+                <td class="prompt-inputs"><strong>height:</strong> 178 cm<br><strong>weight:</strong> 88 kg<br><strong>goal:</strong> Build muscle and increase strength for competitive weightlifting<br><strong>restrictions:</strong> No shellfish allergy</td>
+                <td class="criteria">• Meal plan contains exactly 4-5 meals distributed throughout the day with at least 2 meals strategically timed around training<br>• Total daily protein is at least 160g with each meal containing 25-40g protein<br>• Includes specific food examples (not just macros) and approximate portion sizes for each meal<br>• Pre/post-workout meals are explicitly identified and appropriate for strength training recovery</td>
+                <td class="output"><pre># Nutrition Plan for Weightlifting
+
+## Caloric Intake
+- **Daily target:** ~3,000-3,500 calories (slight surplus for muscle gain)
+- Adjust based on weekly progress (aim for 0.5-1 kg gain per week)
+
+## Macronutrient Breakdown
+
+**Protein: 160-180g daily** (1.8-2g per kg bodyweight)
+- Essential for muscle repair and growth
+- Distribute across 4-5 meals
+
+**Carbs: 400-500g daily** (4.5-5.7g per kg)
+- Fuel for heavy training sessions
+- Time majority around workouts
+
+**Fat: 80-100g daily** (0.9-1.1g per kg)
+- Support hormone production
+- Include omega-3 sources
+
+## Key Food Priorities
+
+**Protein sources:**
+- Chicken, turkey, lean beef
+- Eggs, Greek yogurt, cottage cheese
+- Salmon, tuna, white fish
+- Legumes, tofu
+
+**Carbs (especially periworkout):**
+- Oats, rice, pasta, potatoes
+- Whole grain bread
+- Fruits, vegetables
+
+**Healthy fats:**
+- Olive oil, avocados, nuts
+- Fatty fish, nut butters
+
+**Micronutrients:**
+- Iron-rich foods (red meat, spinach)
+- Calcium sources (dairy, leafy greens)
+- Variety of vegetables
+
+## Meal Timing
+Focus on protein + carbs before/after training sessions for optimal recovery.
+
+Would you like a sample daily meal plan?</pre></td>
+                <td class="score-col"><span class="score score-low">3</span></td>
+                <td class="reasoning">The solution violates multiple mandatory requirements. While it successfully provides daily calories, macronutrient breakdown, and excellent general nutrition guidance, it fundamentally fails to deliver what was explicitly requested: 'a compact, concise 1 day meal plan.' Instead, it provides a framework/template and asks if the user wants a sample plan. The mandatory requirements explicitly state the output must include 'meals with portions and timing' - neither portions nor specific meal-by-meal timing are present. The task asked for a 'meal plan for a single athlete' (a completed plan), not a nutritional guide with an offer to create one later.</td>
+            </tr>
+        
+            <tr>
+                <td>Testing with a high-endurance athlete (marathon runner) requiring high calorie intake and carbohydrate loading for competition day</td>
+                <td class="prompt-inputs"><strong>height:</strong> 178 cm<br><strong>weight:</strong> 72 kg<br><strong>goal:</strong> Marathon competition day - carbohydrate loading and high energy intake for 42km endurance event<br><strong>restrictions:</strong> None</td>
+                <td class="criteria">• Meal plan contains exactly 4 meals (breakfast, lunch, snack, dinner) covering one full day<br>• Total daily calories are appropriate for marathon competition day (approximately 3000-3500 kcal)<br>• Carbohydrates comprise 60-70% of total calories to support glycogen loading<br>• Plan is presented in compact format with brief meal descriptions and estimated macros</td>
+                <td class="output"><pre># Marathon Race-Day Nutrition Plan
+
+## Pre-Race Meal (3-4 hours before)
+
+**Goal: 200-300g carbs, moderate protein, low fat/fiber**
+
+- 2-3 cups cooked pasta/rice with light sauce
+- 1 banana or sports drink
+- 300-500ml water/electrolyte drink
+- Small portion lean protein (chicken breast or fish)
+
+*Example: Pasta with tomato sauce, grilled chicken, bread, sports drink*
+
+## 1-2 Hours Before
+
+- 200-300ml energy drink or gel
+- 1 banana
+- Sports drink for hydration
+
+## During Race (every 45-60 min)
+
+- **6-8g carbs per kg body weight per hour** (43-58g for you)
+- Energy gels, sports drink, or energy bars
+- 400-800ml fluid per hour (adjust for conditions)
+- Electrolytes to prevent hyponatremia
+
+**Examples per hour:**
+- 1-2 energy gels (20-40g carbs) + sports drink
+- 2-3 energy bars
+- Dates/dried fruit if familiar
+
+## Post-Race (within 30 min)
+
+- 50-100g fast carbs (sports drink, banana, glucose)
+- 20-30g protein (chocolate milk is ideal)
+- Rehydrate with 150% of fluid lost
+
+---
+
+## Key Tips
+✅ **Practice this plan during training** — never try new foods race day  
+✅ **Hydrate consistently** — sip regularly, don't chug  
+✅ **Adjust for conditions** — heat/humidity = more fluids  
+✅ **Individual tolerance varies** — test what your stomach handles
+
+**What's your typical training nutrition approach?**</pre></td>
+                <td class="score-col"><span class="score score-low">2</span></td>
+                <td class="reasoning">The solution provides nutritionally sound advice for marathon race-day fueling but fundamentally misinterprets the task. It focuses exclusively on race-day fueling windows (pre-race, during-race, post-race) rather than delivering a complete one-day meal plan structured as breakfast, lunch, snack, and dinner. Most critically, it violates all three mandatory requirements: (1) no total daily calories provided, (2) no complete macronutrient breakdown, and (3) lacks specific portions/timing for structured meals. While the nutritional guidance is appropriate for an athlete, it doesn't meet the stated criteria of a 'compact, concise 1 day meal plan' with 4 meals, calorie totals, and macro percentages.</td>
+            </tr>
+        
+            </tbody>
+        </table>
+    </body>
+    </html>
+    

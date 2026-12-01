@@ -1,0 +1,64 @@
+[
+  {
+    "output": "# Vegan Nutrition Plan for Soccer Performance\n\n## Daily Calorie Target\n**~2,800-3,200 calories** (adjust based on training intensity)\n\n## Macronutrient Breakdown\n\n| Macro | Target | Key Foods |\n|-------|--------|-----------|\n| **Protein** | 110-130g (1.5-1.8g/kg) | Legumes, tofu, tempeh, seitan, nuts, seeds, plant-based protein powder |\n| **Carbs** | 420-480g (5.8-6.7g/kg) | Oats, rice, quinoa, pasta, potatoes, fruits, whole grains |\n| **Fat** | 70-85g | Avocado, nuts, seeds, olive oil, coconut oil |\n\n## Sample Daily Eating Schedule\n\n**Breakfast:** Oatmeal with banana, berries, almond butter, chia seeds\n\n**Mid-morning snack:** Hummus with vegetables + crackers\n\n**Lunch:** Lentil-based curry with brown rice and roasted vegetables\n\n**Pre-training snack:** Banana with peanut butter (1-2 hours before)\n\n**Dinner:** Tofu stir-fry with quinoa, broccoli, sesame oil\n\n**Post-training:** Plant-based protein shake with fruit and oat milk\n\n## Critical Tips\n- **Timing**: Carbs + protein within 30-60 min post-match/training\n- **Hydration**: 3-4L water daily + electrolytes on game days\n- **Variety**: Rotate protein sources to ensure complete amino acid profiles\n- **B12 supplement**: Essential for vegans\n\nWould you like specific meal prep ideas or nutrient timing for match days?",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178",
+        "weight": "72",
+        "goal": "High-intensity soccer performance with sustained energy",
+        "restrictions": "Vegan (no animal products including dairy and eggs)"
+      },
+      "solution_criteria": [
+        "Meal plan covers all three meals and includes protein-rich vegan alternatives adequate for athletic performance",
+        "All ingredients align with vegan dietary restriction",
+        "Plan is concise and formatted for a single day"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a sport-specific dietary restriction scenario (vegan soccer player or lactose-intolerant swimmer) requiring alternative ingredient substitutions while maintaining athletic performance nutrition"
+    },
+    "score": 4,
+    "reasoning": "The solution meets two of three mandatory requirements but critically fails on the third. It includes daily calories and macronutrient breakdown (mandatory requirements 1 and 2), and covers all three meals with vegan protein alternatives (secondary criterion). However, the mandatory requirement for 'meals with portions and timing' is not fully satisfied - portions are entirely missing, and timing is only partially specified. The plan is conceptually sound and concise, but lacks the specificity needed for practical implementation as a complete daily meal plan."
+  },
+  {
+    "output": "# Nutrition Plan for Weightlifting\n\n## Caloric Intake\n- **Daily target:** ~3,000-3,500 calories (slight surplus for muscle gain)\n- Adjust based on weekly progress (aim for 0.5-1 kg gain per week)\n\n## Macronutrient Breakdown\n\n**Protein: 160-180g daily** (1.8-2g per kg bodyweight)\n- Essential for muscle repair and growth\n- Distribute across 4-5 meals\n\n**Carbs: 400-500g daily** (4.5-5.7g per kg)\n- Fuel for heavy training sessions\n- Time majority around workouts\n\n**Fat: 80-100g daily** (0.9-1.1g per kg)\n- Support hormone production\n- Include omega-3 sources\n\n## Key Food Priorities\n\n**Protein sources:**\n- Chicken, turkey, lean beef\n- Eggs, Greek yogurt, cottage cheese\n- Salmon, tuna, white fish\n- Legumes, tofu\n\n**Carbs (especially periworkout):**\n- Oats, rice, pasta, potatoes\n- Whole grain bread\n- Fruits, vegetables\n\n**Healthy fats:**\n- Olive oil, avocados, nuts\n- Fatty fish, nut butters\n\n**Micronutrients:**\n- Iron-rich foods (red meat, spinach)\n- Calcium sources (dairy, leafy greens)\n- Variety of vegetables\n\n## Meal Timing\nFocus on protein + carbs before/after training sessions for optimal recovery.\n\nWould you like a sample daily meal plan?",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178 cm",
+        "weight": "88 kg",
+        "goal": "Build muscle and increase strength for competitive weightlifting",
+        "restrictions": "No shellfish allergy"
+      },
+      "solution_criteria": [
+        "Meal plan contains exactly 4-5 meals distributed throughout the day with at least 2 meals strategically timed around training",
+        "Total daily protein is at least 160g with each meal containing 25-40g protein",
+        "Includes specific food examples (not just macros) and approximate portion sizes for each meal",
+        "Pre/post-workout meals are explicitly identified and appropriate for strength training recovery"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a strength/power athlete (weightlifter) needing protein-focused meals and strategic meal timing around training sessions"
+    },
+    "score": 3,
+    "reasoning": "The solution violates multiple mandatory requirements. While it successfully provides daily calories, macronutrient breakdown, and excellent general nutrition guidance, it fundamentally fails to deliver what was explicitly requested: 'a compact, concise 1 day meal plan.' Instead, it provides a framework/template and asks if the user wants a sample plan. The mandatory requirements explicitly state the output must include 'meals with portions and timing' - neither portions nor specific meal-by-meal timing are present. The task asked for a 'meal plan for a single athlete' (a completed plan), not a nutritional guide with an offer to create one later."
+  },
+  {
+    "output": "# Marathon Race-Day Nutrition Plan\n\n## Pre-Race Meal (3-4 hours before)\n\n**Goal: 200-300g carbs, moderate protein, low fat/fiber**\n\n- 2-3 cups cooked pasta/rice with light sauce\n- 1 banana or sports drink\n- 300-500ml water/electrolyte drink\n- Small portion lean protein (chicken breast or fish)\n\n*Example: Pasta with tomato sauce, grilled chicken, bread, sports drink*\n\n## 1-2 Hours Before\n\n- 200-300ml energy drink or gel\n- 1 banana\n- Sports drink for hydration\n\n## During Race (every 45-60 min)\n\n- **6-8g carbs per kg body weight per hour** (43-58g for you)\n- Energy gels, sports drink, or energy bars\n- 400-800ml fluid per hour (adjust for conditions)\n- Electrolytes to prevent hyponatremia\n\n**Examples per hour:**\n- 1-2 energy gels (20-40g carbs) + sports drink\n- 2-3 energy bars\n- Dates/dried fruit if familiar\n\n## Post-Race (within 30 min)\n\n- 50-100g fast carbs (sports drink, banana, glucose)\n- 20-30g protein (chocolate milk is ideal)\n- Rehydrate with 150% of fluid lost\n\n---\n\n## Key Tips\n\u2705 **Practice this plan during training** \u2014 never try new foods race day  \n\u2705 **Hydrate consistently** \u2014 sip regularly, don't chug  \n\u2705 **Adjust for conditions** \u2014 heat/humidity = more fluids  \n\u2705 **Individual tolerance varies** \u2014 test what your stomach handles\n\n**What's your typical training nutrition approach?**",
+    "test_case": {
+      "prompt_inputs": {
+        "height": "178 cm",
+        "weight": "72 kg",
+        "goal": "Marathon competition day - carbohydrate loading and high energy intake for 42km endurance event",
+        "restrictions": "None"
+      },
+      "solution_criteria": [
+        "Meal plan contains exactly 4 meals (breakfast, lunch, snack, dinner) covering one full day",
+        "Total daily calories are appropriate for marathon competition day (approximately 3000-3500 kcal)",
+        "Carbohydrates comprise 60-70% of total calories to support glycogen loading",
+        "Plan is presented in compact format with brief meal descriptions and estimated macros"
+      ],
+      "task_description": "Write a compact, concise 1 day meal plan for a single athlete",
+      "scenario": "Testing with a high-endurance athlete (marathon runner) requiring high calorie intake and carbohydrate loading for competition day"
+    },
+    "score": 2,
+    "reasoning": "The solution provides nutritionally sound advice for marathon race-day fueling but fundamentally misinterprets the task. It focuses exclusively on race-day fueling windows (pre-race, during-race, post-race) rather than delivering a complete one-day meal plan structured as breakfast, lunch, snack, and dinner. Most critically, it violates all three mandatory requirements: (1) no total daily calories provided, (2) no complete macronutrient breakdown, and (3) lacks specific portions/timing for structured meals. While the nutritional guidance is appropriate for an athlete, it doesn't meet the stated criteria of a 'compact, concise 1 day meal plan' with 4 meals, calorie totals, and macro percentages."
+  }
+]
